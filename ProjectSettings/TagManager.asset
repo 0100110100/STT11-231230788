@@ -54,5 +54,8 @@ TagManager:
   - name: Bird
     uniqueID: 1117834213
     locked: 0
+  - name: Coin
+    uniqueID: 1203325163
+    locked: 0
   m_RenderingLayers:
   - Default
